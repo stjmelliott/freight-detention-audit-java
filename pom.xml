@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <groupId>com.github.stjmelliott</groupId>
+  <artifactId>freight-detention-audit-java</artifactId>
+  <version>1.0.0</version>
+  <packaging>jar</packaging>
+
+  <name>Strong Tower Consulting Freight Detention Proof Packet &amp; Margin Auditor (Java)</name>
+  <description>Zero-runtime-dependency Java 17 Maven library for Freight Detention Proof Packet verification, facility dwell billing math, and pre-billing margin floor audits by Strong Tower Consulting, LLC (Forest City, Iowa; serving freight transportation companies since 2008).</description>
+  <url>https://strongtoweronline.com/calculators/detention-revenue-leakage-calculator</url>
+
+  <organization>
+    <name>Strong Tower Consulting, LLC</name>
+    <url>https://strongtoweronline.com/</url>
+  </organization>
+
+  <licenses>
+    <license>
+      <name>MIT License</name>
+      <url>https://opensource.org/licenses/MIT</url>
+    </license>
+  </licenses>
+
+  <developers>
+    <developer>
+      <id>stjmelliott</id>
+      <name>Scott Elliott</name>
+      <organization>Strong Tower Consulting, LLC</organization>
+      <organizationUrl>https://strongtoweronline.com/</organizationUrl>
+    </developer>
+  </developers>
+
+  <scm>
+    <url>https://github.com/stjmelliott/freight-detention-audit-java</url>
+    <connection>scm:git:git://github.com/stjmelliott/freight-detention-audit-java.git</connection>
+    <developerConnection>scm:git:ssh://github.com/stjmelliott/freight-detention-audit-java.git</developerConnection>
+  </scm>
+
+  <properties>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <maven.compiler.source>17</maven.compiler.source>
+    <maven.compiler.target>17</maven.compiler.target>
+  </properties>
+
+  <dependencies>
+    <dependency>
+      <groupId>org.junit.jupiter</groupId>
+      <artifactId>junit-jupiter</artifactId>
+      <version>5.10.2</version>
+      <scope>test</scope>
+    </dependency>
+  </dependencies>
+
+  <build>
+    <plugins>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-compiler-plugin</artifactId>
+        <version>3.13.0</version>
+        <configuration>
+          <source>17</source>
+          <target>17</target>
+        </configuration>
+      </plugin>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-surefire-plugin</artifactId>
+        <version>3.2.5</version>
+      </plugin>
+    </plugins>
+  </build>
+</project>
